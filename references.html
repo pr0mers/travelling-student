@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>References, The Travelling Student Problem</title>
+<meta name="description" content="All sources of our PROJ 201 poster about the travelling salesman problem.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+:root { color-scheme: light; --blue: #004890; --red: #d8232a; --ink: #14181d; }
+
+* { box-sizing: border-box; }
+
+body {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 12px 12px 40px;
+  background: #dbe8f1;
+  color: var(--ink);
+  font: 400 17px/1.45 Barlow, system-ui, sans-serif;
+}
+h1, h2 { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 700; line-height: 1; }
+
+header {
+  padding: 20px 24px 21px;
+  border-radius: 18px;
+  background: var(--blue);
+  box-shadow: inset 0 0 0 4px var(--blue), inset 0 0 0 7px #fff;
+  color: #fff;
+}
+h1 { margin: 0; font-size: clamp(30px, 8vw, 46px); }
+header p { margin: 8px 0 0; }
+
+section { margin-top: 14px; padding: 20px 22px 8px; border-radius: 16px; background: #fff; }
+h2 { margin: 0 0 6px; color: var(--blue); font-size: 29px; }
+ol { margin: 0; padding: 0; list-style: none; }
+li { position: relative; padding: 11px 0 12px 46px; border-top: 1.5px solid #dde3e8; overflow-wrap: anywhere; }
+li:first-child { border-top: 0; }
+li b { position: absolute; left: 0; font-weight: 600; }
+li small { display: block; margin-top: 2px; color: #4b545e; font-size: 15px; }
+a { color: var(--blue); }
+a:hover { color: var(--red); }
+section > p { margin: 0 0 12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>References</h1>
+  <p>The Travelling Student Problem. PROJ 201, The Roots of Combinatorics, Sabancı University, Fall 2026.<br>
+  Enes Erin, Ömer Habip Tokuoğlu, Nurullah Kaya, Adil Mammadli. Supervisor: Ayesha Asloob Qureshi.</p>
+</header>
+
+<section>
+  <h2>Academic references</h2>
+  <ol>
+    <li><b>[1]</b> R. Dankoff and S. Kim (translators), <i>An Ottoman Traveller: Selections from the Book of Travels of Evliya Çelebi</i>, Eland, London, 2010. ISBN 1-906011-44-3.
+      <small>Evliya Çelebi and his forty years of travel.</small></li>
+    <li><b>[2]</b> N. L. Biggs, E. K. Lloyd and R. J. Wilson, <i>Graph Theory 1736–1936</i>, Clarendon Press, Oxford, 1976. ISBN 0-19-853901-0.
+      <small>Euler and the bridges of Königsberg.</small></li>
+    <li><b>[3]</b> D. L. Applegate, R. E. Bixby, V. Chvátal and W. J. Cook, <i>The Traveling Salesman Problem: A Computational Study</i>, Princeton University Press, 2007. <a href="https://assets.press.princeton.edu/chapters/s8451.pdf">First chapter</a>, <a href="https://math.uwaterloo.ca/tsp/book/contents.html">contents</a>
+      <small>The salesman's book from 1832, Hamilton's game and drilling circuit boards.</small></li>
+    <li><b>[4]</b> K. Menger, Das Botenproblem, in: <i>Ergebnisse eines mathematischen Kolloquiums</i> 2, Teubner, Leipzig, 1932, pp. 11–12. <a href="https://math.uwaterloo.ca/tsp/history/biblio/1930.html">About this text</a>
+      <small>The postman, a problem he posed in Vienna in 1930.</small></li>
+    <li><b>[5]</b> G. Dantzig, R. Fulkerson and S. Johnson, Solution of a large-scale traveling-salesman problem, <i>Journal of the Operations Research Society of America</i> 2(4), 393–410, 1954. <a href="https://doi.org/10.1287/opre.2.4.393">doi:10.1287/opre.2.4.393</a>
+      <small>The tour through 49 cities, and the method of Figure 7.</small></li>
+    <li><b>[6]</b> M. Held and R. M. Karp, A dynamic programming approach to sequencing problems, <i>Journal of the Society for Industrial and Applied Mathematics</i> 10(1), 196–210, 1962. <a href="https://doi.org/10.1137/0110015">doi:10.1137/0110015</a>
+      <small>Our second method.</small></li>
+    <li><b>[7]</b> R. Bellman, Dynamic programming treatment of the travelling salesman problem, <i>Journal of the ACM</i> 9(1), 61–63, 1962. <a href="https://doi.org/10.1145/321105.321111">doi:10.1145/321105.321111</a>
+      <small>The same idea in the same year.</small></li>
+    <li><b>[8]</b> Q. Huangfu and J. A. J. Hall, Parallelizing the dual revised simplex method, <i>Mathematical Programming Computation</i> 10(1), 119–142, 2018. <a href="https://doi.org/10.1007/s12532-017-0130-5">doi:10.1007/s12532-017-0130-5</a>
+      <small>HiGHS, the solver we used for the 312 stops.</small></li>
+    <li><b>[9]</b> C. Holland, J. Levis, R. Nuggehalli, B. Santilli and J. Winters, UPS optimizes delivery routes, <i>Interfaces</i> 47(1), 8–23, 2017. <a href="https://doi.org/10.1287/inte.2016.0875">doi:10.1287/inte.2016.0875</a>
+      <small>Parcel vans. The 100 million miles are on page 19.</small></li>
+    <li><b>[10]</b> N. Agatz, P. Bouman and M. Schmidt, Optimization approaches for the traveling salesman problem with drone, <i>Transportation Science</i> 52(4), 965–981, 2018. <a href="https://doi.org/10.1287/trsc.2017.0791">doi:10.1287/trsc.2017.0791</a>
+      <small>A lorry and a drone that work together.</small></li>
+    <li><b>[11]</b> A. Allahverdi, The third comprehensive survey on scheduling problems with setup times/costs, <i>European Journal of Operational Research</i> 246(2), 345–378, 2015. <a href="https://doi.org/10.1016/j.ejor.2015.04.004">doi:10.1016/j.ejor.2015.04.004</a>
+      <small>Factory jobs, where the order changes the cleaning time.</small></li>
+    <li><b>[12]</b> S. Cook, The P versus NP problem, in: J. Carlson, A. Jaffe and A. Wiles (editors), <i>The Millennium Prize Problems</i>, Clay Mathematics Institute and American Mathematical Society, 2006, pp. 87–104. <a href="https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf">Text</a>, <a href="https://www.claymath.org/library/monographs/MPPc.pdf">whole book</a>
+      <small>The million-dollar question.</small></li>
+  </ol>
+</section>
+
+<section>
+  <h2>Data and map sources</h2>
+  <ol>
+    <li><b>[13]</b> Köfteci Yusuf, list of branches with their positions, <a href="https://www.kofteciyusuf.com">kofteciyusuf.com</a>, December 2026.
+      <small>312 branches. Two positions on the website were wrong and we corrected them.</small></li>
+    <li><b>[14]</b> Natural Earth, 1:10m country borders and lakes, <a href="https://www.naturalearthdata.com">naturalearthdata.com</a>.
+      <small>The maps on the poster and in the game.</small></li>
+  </ol>
+</section>
+
+<section>
+  <h2>Further reading</h2>
+  <p>A. Schrijver, On the history of combinatorial optimization (till 1960), in: K. Aardal, G. L. Nemhauser and R. Weismantel (editors), <i>Handbook on Discrete Optimization</i>, Elsevier, 2005, pp. 1–68. <a href="https://homepages.cwi.nl/~lex/files/histco.pdf">Text</a></p>
+  <p>The game from our poster: <a href="./">The Travelling Student</a></p>
+</section>
+</body>
+</html>
